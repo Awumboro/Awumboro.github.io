@@ -12,7 +12,7 @@ export default function Footer() {
       <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
         <div className="flex flex-col sm:items-start text-center sm:text-left">
           <p className="font-medium text-slate-800 dark:text-zinc-200">
-            Justine Kojo Awumboro
+            Justine Kojo
           </p>
           <p className="text-xs text-slate-500 dark:text-zinc-500 mt-0.5">
             Google PhD Fellow • Geospatial Data Scientist • Transport Systems Researcher

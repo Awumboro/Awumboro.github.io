@@ -170,7 +170,7 @@ export default function Home() {
             <div className="absolute -inset-1 bg-gradient-to-tr from-blue-600 via-indigo-500 to-sky-400 rounded-full blur opacity-30 group-hover:opacity-60 transition duration-500"></div>
             <img
               src="/profile.png"
-              alt="Justine Kojo Awumboro"
+              alt="Justine Kojo"
               className="relative w-32 h-32 md:w-36 md:h-36 object-cover object-center rounded-full border-2 border-white dark:border-zinc-900 shadow-xl"
             />
           </div>
@@ -273,7 +273,7 @@ export default function Home() {
           >
             <div className="bg-white dark:bg-zinc-900/60 border border-slate-200/90 dark:border-zinc-800 p-6 sm:p-8 rounded-2xl shadow-sm text-slate-700 dark:text-zinc-300 leading-relaxed text-sm sm:text-base space-y-4">
               <p>
-                I am <strong className="text-slate-900 dark:text-white">Justine Kojo Awumboro</strong>, a geomatics engineer and geospatial analyst working at the intersection of urban systems, Earth Observation, and data science. My research explores how cities function, how infrastructure systems perform under stress, and how spatial data can support evidence-based planning and policy decisions in rapidly growing African cities.
+                I am <strong className="text-slate-900 dark:text-white">Justine Kojo</strong>, a geomatics engineer and geospatial analyst working at the intersection of urban systems, Earth Observation, and data science. My research explores how cities function, how infrastructure systems perform under stress, and how spatial data can support evidence-based planning and policy decisions in rapidly growing African cities.
               </p>
 
               <p>
