@@ -1,0 +1,27 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justine Kojo has moved to justinekojo.com</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://justinekojo.com/" />
+  <meta http-equiv="refresh" content="0; url=https://justinekojo.com/" />
+  <script>
+    (function () {
+      var path = location.pathname || "/";
+      var allowed = ["/", "/projects", "/tutorials"];
+      var clean = path.replace(/\/+$/, "") || "/";
+      var target = "https://justinekojo.com" + (allowed.indexOf(clean) !== -1 ? clean : "/") + location.hash;
+      location.replace(target);
+    })();
+  </script>
+  <style>
+    body { font-family: system-ui, sans-serif; display: flex; min-height: 100vh; align-items: center; justify-content: center; margin: 0; background: #f8fafc; color: #0f172a; }
+    a { color: #2563eb; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <p>This site has moved to <a href="https://justinekojo.com/">justinekojo.com</a>.</p>
+</body>
+</html>
